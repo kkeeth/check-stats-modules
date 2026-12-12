@@ -45,7 +45,7 @@
   },
   "homepage": "https://github.com/kkeeth/check-stats-modules#readme",
   "volta": {
-    "node": "24.24.0"
+    "node": "26.15.0"
   },
   "packageManager": "pnpm@12.29.0"
 }
