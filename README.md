@@ -82,6 +82,26 @@ $ csm cmd-ranking check-stats-modules -m -T
 ╚═════════════════════╧════════════╧════════════╧═══════════╝
 ```
 
+If you need this year's downloads per month, you can use `-b` or `--monthly` option.
+It shows the downloads from January to this month (this month is counted up to today).
+With `-T`, the total row is added (and the total column too, when two or more modules are specified).
+
+```cmd
+$ csm cmd-ranking check-stats-modules -b -T
+
+╔═════════╤═════════════════════╤═════════════╤═══════╗
+║ month   ║ check-stats-modules ║ cmd-ranking ║ Total ║
+╟─────────┼─────────────────────┼─────────────┼───────╢
+║ 2026-01 ║ 67                  ║ 8           ║ 75    ║
+╟─────────┼─────────────────────┼─────────────┼───────╢
+║ 2026-02 ║ 104                 ║ 44          ║ 148   ║
+╟─────────┼─────────────────────┼─────────────┼───────╢
+║ 2026-03 ║ 86                  ║ 8           ║ 94    ║
+╟─────────┼─────────────────────┼─────────────┼───────╢
+║ Total   ║ 257                 ║ 60          ║ 317   ║
+╚═════════╧═════════════════════╧═════════════╧═══════╝
+```
+
 ## Options
 
 ```
@@ -93,6 +113,7 @@ $ csm cmd-ranking check-stats-modules -m -T
 -m, --month          Set "from" 1 month                              [boolean]
 -M, --specify-month  Set the month to be counted (but only this year)
 -w, --week           Set "from" 1 week                               [boolean]
+-b, --monthly        Show this year's downloads per month in a table [boolean]
 -T, --total          Show the total count of specified modules       [boolean]
 -h, --help           Show help                                       [boolean]
 ```
