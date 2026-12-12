@@ -22,8 +22,8 @@
     "jest": "^30.0.0"
   },
   "scripts": {
-    "lint": "pnpm biome lint --apply ./lib/*.js",
-    "lint:fix": "pnpm biome format --write ./lib/*.js",
+    "lint": "biome lint --write ./lib/*.js",
+    "lint:fix": "biome format --write ./lib/*.js",
     "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
   },
   "engines": {
